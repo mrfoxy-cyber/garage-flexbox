@@ -1,0 +1,84 @@
+body {
+    background-color: #0d2235;
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+.garage-container {
+    max-width: 800px;
+    margin: 100px auto;
+    
+}
+
+.garage-floor {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 20px;
+    background-color: #163856;
+    border: 2px solid #5a3201;
+    border-radius: 8px;
+}
+
+.parking-spot {
+    flex: 1 1 170px;
+    height: 100px;
+    background-color: #1f486b;
+    border: 2px dashed #ff6a00;
+    border-radius: 4px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    color: #333;
+    container-type: inline-size;
+}
+
+.car {
+    font-size: clamp(24px, 25cqw, 72px);
+}
+
+    .car.red {
+        filter: none;
+    }
+
+    .car.blue {
+        filter: hue-rotate(240deg);
+    }
+
+    .car.green {
+        filter: hue-rotate(120deg);
+    }
+
+    .car.yellow {
+        filter: hue-rotate(70deg) brightness(2);
+    }
+
+h1 {
+    text-align: center;
+    color: #ff6a00;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .garage-container {
+        margin: 20px auto;
+        padding: 10px;
+    }
+
+    .garage-floor {
+        padding: 10px;
+        justify-content: center;
+    }
+
+    h1 {
+        font-size: clamp(14px, 6vw, 24px);
+        text-align: center;
+        overflow-wrap: anywhere;
+    }
+
+    .parking-spot {
+        flex: 1 1 170px;
+    }
+}
